@@ -25,14 +25,13 @@ flowchart LR
 |---|---|---|
 | 1 | run all three parts on your own computer | [start here](docs/week-1.md) |
 | 2 | put the app on one AWS Ubuntu server and secure it | coming next |
-| 3 | AWS-native CI/CD (CodePipeline, CodeBuild, CodeDeploy), keeping GitHub as the reference repo | planned |
+| 3 | AWS-native CI/CD (CodePipeline, CodeBuild, CodeDeploy) | planned |
 | 4 | managed AWS services, and self-hosted vs managed | planned |
 
 ## Before you start
 
-- Windows, macOS, or Ubuntu (no Docker, VM, or WSL needed for week 1; week 2 uses an Ubuntu server)
-- Git, Python 3, Node.js, and PostgreSQL
-- No AWS account needed until week 2
+- Windows, macOS, or Ubuntu, just have one os, doesnt matter which
+- Git, Python 3, Node.js, and PostgreSQL — install these beforehand (see the [week 1 doc](docs/week-1.md#1-install-the-tools))
 
 ## Two rules
 
