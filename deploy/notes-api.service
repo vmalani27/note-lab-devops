@@ -1,0 +1,18 @@
+[Unit]
+Description=notes-lab FastAPI service
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+User=notesapp
+Group=notesapp
+WorkingDirectory=/opt/notes-lab/backend
+EnvironmentFile=/etc/notes-lab/notes-api.env
+ExecStart=/opt/notes-lab/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
