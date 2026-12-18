@@ -24,7 +24,7 @@ flowchart LR
 | Week | Theme | Topics | Ends with | Status |
 |---|---|---|---|---|
 | 1 | run it on your laptop | React, FastAPI, Postgres, `.env`, ports, `127.0.0.1` vs `0.0.0.0` | your phone can open the app | [week 1](docs/week-1.md) |
-| 2 | put it on a server | custom VPC, subnet, IGW, route table, SG, EC2, Elastic IP, Nginx, HTTPS (Certbot), basic auth, rate limit, systemd, secrets, backups, updates, runbook | a hardened HTTPS server on AWS | coming next |
+| 2 | put it on a server | custom VPC, subnet, IGW, route table, SG, EC2, Elastic IP, Nginx, HTTPS (Certbot), basic auth, rate limit, systemd, secrets, backups, updates, runbook | a hardened HTTPS server on AWS | [week 2](docs/week-2.md) |
 | 3 | stop deploying by hand | CodePipeline, CodeBuild, CodeDeploy, tests, rollback | a push deploys itself | planned |
 | 4 | what should AWS run for you? | RDS, backups, monitoring, cost, self-hosted vs managed | you can justify each choice | planned |
 
@@ -38,6 +38,7 @@ flowchart LR
 
 ```text
 backend/    the API and database setup
+deploy/     systemd and Nginx configs (week 2)
 frontend/   the web page
 docs/       one guide per week
 ```
