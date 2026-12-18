@@ -4,6 +4,15 @@
 !.env.example
 *.pem
 *.key
+.htpasswd
+*.htpasswd
+
+# Backups and database dumps
+backups/
+*.dump
+*.bak
+*.sql
+!backend/schema.sql
 
 # Python
 .venv/

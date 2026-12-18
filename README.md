@@ -1,12 +1,12 @@
 # notes-lab
 
-Learn DevOps with one small app. You run it on your own computer first, then put it on AWS.
+A public, follow-along DevOps series using one small notes app. Run it on your laptop first, then move it to AWS step by step.
 
 **New to this? That's fine.** You only need to know how to open a terminal and type a command.
 
 ## What you're building
 
-A notes app: you can add a note, see your notes and delete them. It has three parts.
+A notes app (list, add, delete) with three parts:
 
 ```mermaid
 flowchart LR
@@ -21,22 +21,18 @@ flowchart LR
 
 ## The four weeks
 
-| Week | You will | Status |
-|---|---|---|
-| 1 | run all three parts on your own computer | [start here](docs/week-1.md) |
-| 2 | put the app on one AWS Ubuntu server and secure it | coming next |
-| 3 | AWS-native CI/CD (CodePipeline, CodeBuild, CodeDeploy) | planned |
-| 4 | managed AWS services, and self-hosted vs managed | planned |
+| Week | Theme | Topics | Ends with | Status |
+|---|---|---|---|---|
+| 1 | run it on your laptop | React, FastAPI, Postgres, `.env`, ports, `127.0.0.1` vs `0.0.0.0` | your phone can open the app | [week 1](docs/week-1.md) |
+| 2 | put it on a server | custom VPC, subnet, IGW, route table, SG, EC2, Elastic IP, Nginx, HTTPS (Certbot), basic auth, rate limit, systemd, secrets, backups, updates, runbook | a hardened HTTPS server on AWS | coming next |
+| 3 | stop deploying by hand | CodePipeline, CodeBuild, CodeDeploy, tests, rollback | a push deploys itself | planned |
+| 4 | what should AWS run for you? | RDS, backups, monitoring, cost, self-hosted vs managed | you can justify each choice | planned |
 
 ## Before you start
 
-- Windows, macOS, or Ubuntu, just have one os, doesnt matter which
-- Git, Python 3, Node.js, and PostgreSQL — install these beforehand (see the [week 1 doc](docs/week-1.md#1-install-the-tools))
-
-## Two rules
-
-1. **Never commit a password.** Real values go in `.env`, which Git ignores. [`.env.example`](.env.example) holds placeholders only.
-2. **Stuck? Read the error first.** Then check the "if it breaks" note for that step.
+- Windows, macOS, or Ubuntu—any one OS is enough for week 1
+- Git, Python 3, Node.js, and PostgreSQL — install these beforehand (see [week 1](docs/week-1.md))
+- No AWS account needed until week 2 (week 2 uses a free DuckDNS subdomain for HTTPS; buying a domain is optional)
 
 ## Where things are
 
